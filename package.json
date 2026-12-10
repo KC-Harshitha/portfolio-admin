@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-admin",
+  "version": "1.0.0",
+  "description": "Dynamic portfolio with admin dashboard and REST API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}

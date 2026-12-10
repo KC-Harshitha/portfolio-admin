@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="admin-top">
+      <div style="flex:1;min-width:220px"><label for="key">Admin key</label><input id="key" type="password" autocomplete="off"></div>
+      <button id="save-key">Unlock</button>
+      <a href="index.html">View portfolio</a>
+    </div>
+    <div class="status" id="status" role="status"></div>
+    <div id="panels"></div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>
