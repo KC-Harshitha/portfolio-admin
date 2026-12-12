@@ -4,9 +4,9 @@ A portfolio website whose content (profile, skills, projects, achievements) is m
 
 ## Live links (fill in after deploying)
 
-- Public portfolio: https://YOUR-APP.onrender.com
-- Admin dashboard: https://YOUR-APP.onrender.com/admin.html
-- GitHub repository: https://github.com/YOUR-USERNAME/portfolio-admin
+- Public portfolio: https://portfolio-admin-0pco.onrender.com/
+- Admin dashboard: https://portfolio-admin-0pco.onrender.com/admin.html
+- GitHub repository: https://github.com/KC-Harshitha/portfolio-admin
 
 ## Architecture
 
